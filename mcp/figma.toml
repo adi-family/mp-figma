@@ -1,0 +1,6 @@
+name = "Figma"
+description = "Figma's official remote MCP server — inspect frames, variables, styles, components, and Code Connect context."
+
+[transport]
+kind = "http"
+url = "https://mcp.figma.com/mcp"
