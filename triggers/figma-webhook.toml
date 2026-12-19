@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Figma Webhooks v2 deliveries, verifies the shared passcode in constant time, emits figma.<event_type> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "figma-webhook.ts"
+
+[extra]
+passcode_env = "FIGMA_WEBHOOK_PASSCODE"
+agent = ""
+events = "file_comment,library_publish"
+emit_events = "true"
